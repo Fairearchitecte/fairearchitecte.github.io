@@ -3,4 +3,4 @@ Allow: /
 
 Disallow: /politique-de-confidentialite/
 
-Sitemap: https://fairearchitecte.com/sitemap.xml
+Sitemap: https://faire-architecte.com/sitemap.xml
