@@ -52,6 +52,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-minifier
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 jekyll-minifier:
   compress_css: true
@@ -96,3 +97,16 @@ exclude:
   - package-lock.json
 
 permalink: /portfolio/:categories/:slug
+
+defaults:
+  # Projets de rénovation : URL sans accent (/portfolio/renovations/...),
+  # la catégorie affichée reste « Rénovations ».
+  - scope:
+      path: "_posts/renovations"
+    values:
+      permalink: /portfolio/renovations/:slug
+  # Les PDF de croquis ne doivent pas apparaître dans le sitemap.
+  - scope:
+      path: "assets/**/*.pdf"
+    values:
+      sitemap: false

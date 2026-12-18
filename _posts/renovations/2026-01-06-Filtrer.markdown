@@ -2,6 +2,8 @@
 layout: post
 title:  "Filtrer"
 slug: "filtrer"
+redirect_from:
+  - /portfolio/rénovations/filtrer
 seo_title: "Filtrer – Rénovation d'une cave de vieillissement de champagne dans la Marne | FAIRE Architecte"
 description: "Cave de vieillissement de champagne rénovée à Sacy (Marne) : revêtements résistants à l'humidité, double éclairage pour conservation et travail. FAIRE Architecte."
 categories:
