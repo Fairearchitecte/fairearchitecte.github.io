@@ -60,12 +60,14 @@ layout: base
                                 <span>Tous les projets</span>
                             </a>
                         </li>
+                        {% assign category_pages = site.pages | where: "layout", "category" %}
                         {% for sitecategory in site.categories %}
-                        {% assign category_slug = sitecategory | first | slugify: 'latin' %}
                         {% assign category_label = sitecategory | first %}
+                        {% assign category_page = category_pages | where: "title", category_label | first %}
+                        {% if category_page %}{% assign category_url = category_page.url %}{% else %}{% assign category_url = category_label | slugify: 'latin' | prepend: '/portfolio/' %}{% endif %}
                           <li class="filters-timeline link">
                             <a class="filter-option2"
-                                href="/portfolio/{{ category_slug }}">{{ category_label }}, </a>
+                                href="{{ category_url }}">{{ category_label }}, </a>
                           </li>
                           
                         {% endfor %}

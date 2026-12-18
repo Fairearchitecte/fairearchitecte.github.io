@@ -150,7 +150,7 @@ Copier un projet existant **de la même catégorie** et le renommer selon le for
 | Extensions | `_posts/2025-01-06-Articuler.markdown` | `_posts/` |
 | Meubles | `_posts/2026-01-06-Façonner.markdown` | `_posts/` |
 | Rénovations | `_posts/renovations/2026-01-06-Accueillir.markdown` | **`_posts/renovations/`** |
-| Tertiaire / ERP | — | voir la remarque ci-dessous |
+| Tertiaire / ERP | n'importe quel projet (ex. `Articuler`) | **`_posts/erp/`** (dossier à créer pour le premier projet) |
 
 La date dans le nom de fichier détermine l'ordre d'affichage (du plus récent au plus ancien).
 
@@ -158,7 +158,7 @@ La date dans le nom de fichier détermine l'ordre d'affichage (du plus récent a
 >
 > **Ne pas recopier les lignes `redirect_from`** présentes dans Accueillir et Filtrer : elles redirigent les anciennes adresses de ces deux projets uniquement. Les supprimer dans la copie.
 >
-> **Tertiaire / ERP :** la catégorie n'est pas encore prête à recevoir un projet (l'adresse générée et le lien du filtre seraient incorrects). Faire préparer la catégorie avant de publier le premier projet ERP.
+> **Projets Tertiaire / ERP :** le fichier doit être placé dans `_posts/erp/` et la catégorie écrite exactement `- Tertiaire / ERP` (fil d'Ariane : `name: "Tertiaire / ERP"`, `url: "/portfolio/erp/"`). Le projet obtient l'adresse `/portfolio/erp/nom-du-projet`. **Hors de ce dossier, le « / » du nom de catégorie casse l'adresse du projet** (et la construction du site en local sous Windows). La catégorie apparaît automatiquement dans les filtres du portfolio dès le premier projet publié.
 
 ---
 
@@ -174,7 +174,7 @@ slug: "nom-du-projet"            # Identifiant URL (minuscules, sans accents, sa
 seo_title: "Nom – Description courte | FAIRE Architecte"
 description: "Description meta pour le référencement (150-160 caractères)."
 categories:
-- Constructions                  # Une seule catégorie, écrite exactement : Constructions, Extensions, Rénovations, Meubles
+- Constructions                  # Une seule catégorie, écrite exactement : Constructions, Extensions, Rénovations, Meubles, Tertiaire / ERP
 breadcrumbs:
   - name: "Accueil"
     url: "/"

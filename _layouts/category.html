@@ -62,14 +62,14 @@ layout: page
                 <div id="filters-gradient">
                     <ul id="filters" class="filters-options-wrapper">
 
+                        {% assign category_pages = site.pages | where: "layout", "category" %}
                         {% for sitecategory in site.categories %}
-                        {% assign categorypage = category %}
-                        {% assign categorypage_slug = categorypage | slugify: 'latin' %}
-                        {% assign category_slug = sitecategory | first | slugify: 'latin' %}
                         {% assign category_label = sitecategory | first %}
+                        {% assign category_page = category_pages | where: "title", category_label | first %}
+                        {% if category_page %}{% assign category_url = category_page.url %}{% else %}{% assign category_url = category_label | slugify: 'latin' | prepend: '/portfolio/' %}{% endif %}
                         <li class="filters-timeline link">
-                            <a class="filter-option2{% if categorypage_slug == category_slug %} is_active{% endif %}"
-                                href="/portfolio/{{ category_slug }}">{{ category_label }},
+                            <a class="filter-option2{% if category == category_label %} is_active{% endif %}"
+                                href="{{ category_url }}">{{ category_label }},
                             </a>
                         </li>
                         {% endfor %}

@@ -105,6 +105,12 @@ defaults:
       path: "_posts/renovations"
     values:
       permalink: /portfolio/renovations/:slug
+  # Projets Tertiaire / ERP : le « / » du nom de catégorie ne doit pas
+  # entrer dans l'URL (/portfolio/erp/...).
+  - scope:
+      path: "_posts/erp"
+    values:
+      permalink: /portfolio/erp/:slug
   # Les PDF de croquis ne doivent pas apparaître dans le sitemap.
   - scope:
       path: "assets/**/*.pdf"
