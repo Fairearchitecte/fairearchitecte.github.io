@@ -163,7 +163,7 @@ captionimg18: "APRES - Chambre marron"
                         <figure class="zoom-img-wrapper">
                             <a href="{{ page.img3 }}" class="image-link">
                                 {% assign img3 = page.img3 %}
-                                {% assign img31alt = page.altimg3 %}
+                                {% assign img3alt = page.altimg3 %}
                                 {% include img.html
                                     path=img3
                                     alt=img3alt

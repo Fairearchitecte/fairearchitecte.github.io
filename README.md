@@ -142,13 +142,23 @@ Pour les deux images de vignette (thumbnail), prévoir une version carrée suffi
 
 ### 2. Créer le fichier du projet
 
-Copier un fichier existant de `_posts/` et le renommer selon le format :
+Copier un projet existant **de la même catégorie** et le renommer selon le format `AAAA-MM-JJ-NomDuProjet.markdown` :
 
-```
-_posts/AAAA-MM-JJ-NomDuProjet.markdown
-```
+| Catégorie | Projet à copier | Dossier de la copie |
+|---|---|---|
+| Constructions | `_posts/2025-01-06-Ancrer.markdown` | `_posts/` |
+| Extensions | `_posts/2025-01-06-Articuler.markdown` | `_posts/` |
+| Meubles | `_posts/2026-01-06-Façonner.markdown` | `_posts/` |
+| Rénovations | `_posts/renovations/2026-01-06-Accueillir.markdown` | **`_posts/renovations/`** |
+| Tertiaire / ERP | — | voir la remarque ci-dessous |
 
 La date dans le nom de fichier détermine l'ordre d'affichage (du plus récent au plus ancien).
+
+> **Projets de rénovation :** le fichier doit être placé dans `_posts/renovations/`. Une règle de `_config.yml` lui donne alors une adresse sans accent (`/portfolio/renovations/nom-du-projet`), tandis que la catégorie affichée reste « Rénovations ».
+>
+> **Ne pas recopier les lignes `redirect_from`** présentes dans Accueillir et Filtrer : elles redirigent les anciennes adresses de ces deux projets uniquement. Les supprimer dans la copie.
+>
+> **Tertiaire / ERP :** la catégorie n'est pas encore prête à recevoir un projet (l'adresse générée et le lien du filtre seraient incorrects). Faire préparer la catégorie avant de publier le premier projet ERP.
 
 ---
 
@@ -164,7 +174,7 @@ slug: "nom-du-projet"            # Identifiant URL (minuscules, sans accents, sa
 seo_title: "Nom – Description courte | FAIRE Architecte"
 description: "Description meta pour le référencement (150-160 caractères)."
 categories:
-- Constructions                  # Une seule catégorie parmi : Constructions, Extensions, Rénovations, Meubles
+- Constructions                  # Une seule catégorie, écrite exactement : Constructions, Extensions, Rénovations, Meubles
 breadcrumbs:
   - name: "Accueil"
     url: "/"
@@ -198,7 +208,7 @@ detail6b: ""
 description1: "Premier paragraphe de description du projet."
 description2: "Deuxième paragraphe de description du projet."
 
-# Images (jusqu'à 10 — laisser vide si non utilisée)
+# Images (jusqu'à 18, affichées par rangées de 3 — laisser vide si non utilisée)
 img1: "/assets/images/projects/nom-du-projet/01_IMAGE.jpg"
 altimg1: "Description de l'image pour l'accessibilité"
 captionimg1: "Légende affichée sous l'image"
@@ -211,9 +221,12 @@ img3: ""
 altimg3: ""
 captionimg3: ""
 
-# … répéter jusqu'à img10
+# … répéter jusqu'à img18
 ---
 ```
+
+- `altimg` : description de l'image pour Google et l'accessibilité (ex. « Cuisine après travaux – projet Éclore, Reims, FAIRE Architecte »).
+- `captionimg` : légende visible sous l'image.
 
 Le corps du fichier (après le second `---`) contient le HTML de mise en page — **ne pas le modifier** si vous vous basez sur un projet existant de la même structure.
 
@@ -237,7 +250,7 @@ Cela crée les versions redimensionnées dans `assets/images/resized/` et met à
 bundle exec jekyll serve
 ```
 
-Ouvrir `http://localhost:4000/portfolio/` pour vérifier que le projet apparaît bien dans la bonne catégorie, et `http://localhost:4000/nom-du-projet/` pour contrôler la page de détail.
+Ouvrir `http://localhost:4000/portfolio/` pour vérifier que le projet apparaît bien dans la bonne catégorie, et `http://localhost:4000/portfolio/<catégorie>/<slug>` pour contrôler la page de détail (ex. `http://localhost:4000/portfolio/renovations/eclore`).
 
 ---
 
@@ -310,4 +323,4 @@ Une fois le push effectué, GitHub Actions déclenche automatiquement le pipelin
 1. **Build Jekyll** — génère le site statique dans `_site/`
 2. **Déploiement** — le site compilé est publié sur GitHub Pages
 
-La mise en ligne prend généralement **1 à 2 minutes**. L'avancement est visible dans l'onglet **Actions** du dépôt GitHub. Le site est accessible à l'adresse configurée dans `_config.yml` (`url: "https://faire-architecte.com"`).
+La mise en ligne prend généralement **1 à 2 minutes**. L'avancement est visible dans l'onglet **Actions** du dépôt GitHub : une seule ligne « Deploy Jekyll with GitHub Pages/Encryption » apparaît par envoi. Verte, le site est à jour ; rouge, la publication a échoué et le site en ligne n'a pas changé. Le site est accessible à l'adresse configurée dans `_config.yml` (`url: "https://faire-architecte.com"`).
