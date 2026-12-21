@@ -671,6 +671,126 @@
     "width": 1382,
     "height": 1065
   },
+  "projects/eclore/TERRAZZO.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/TERRAZZO.webp 240w",
+      "/assets/images/resized/480/projects/eclore/TERRAZZO.webp 480w",
+      "/assets/images/resized/600/projects/eclore/TERRAZZO.webp 600w",
+      "/assets/images/resized/800/projects/eclore/TERRAZZO.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/TERRAZZO.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/TERRAZZO.webp",
+    "width": 763,
+    "height": 1024
+  },
+  "projects/eclore/PLAN.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/PLAN.webp 240w",
+      "/assets/images/resized/480/projects/eclore/PLAN.webp 480w",
+      "/assets/images/resized/600/projects/eclore/PLAN.webp 600w",
+      "/assets/images/resized/800/projects/eclore/PLAN.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/PLAN.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/PLAN.webp",
+    "width": 3507,
+    "height": 2480
+  },
+  "projects/eclore/IMAGE AVANT 02.jpg": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/IMAGE AVANT 02.webp 240w",
+      "/assets/images/resized/480/projects/eclore/IMAGE AVANT 02.webp 480w",
+      "/assets/images/resized/600/projects/eclore/IMAGE AVANT 02.webp 600w",
+      "/assets/images/resized/800/projects/eclore/IMAGE AVANT 02.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/IMAGE AVANT 02.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/IMAGE AVANT 02.webp",
+    "width": 1080,
+    "height": 1921
+  },
+  "projects/eclore/IMAGE AVANT 01 .jpg": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/IMAGE AVANT 01 .webp 240w",
+      "/assets/images/resized/480/projects/eclore/IMAGE AVANT 01 .webp 480w",
+      "/assets/images/resized/600/projects/eclore/IMAGE AVANT 01 .webp 600w",
+      "/assets/images/resized/800/projects/eclore/IMAGE AVANT 01 .webp 800w",
+      "/assets/images/resized/1200/projects/eclore/IMAGE AVANT 01 .webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/IMAGE AVANT 01 .webp",
+    "width": 1080,
+    "height": 1921
+  },
+  "projects/eclore/ELEVATIONS.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/ELEVATIONS.webp 240w",
+      "/assets/images/resized/480/projects/eclore/ELEVATIONS.webp 480w",
+      "/assets/images/resized/600/projects/eclore/ELEVATIONS.webp 600w",
+      "/assets/images/resized/800/projects/eclore/ELEVATIONS.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/ELEVATIONS.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/ELEVATIONS.webp",
+    "width": 3507,
+    "height": 2480
+  },
+  "projects/eclore/Croquis avant projetCARRE.jpg": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/Croquis avant projetCARRE.webp 240w",
+      "/assets/images/resized/480/projects/eclore/Croquis avant projetCARRE.webp 480w",
+      "/assets/images/resized/600/projects/eclore/Croquis avant projetCARRE.webp 600w",
+      "/assets/images/resized/800/projects/eclore/Croquis avant projetCARRE.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/Croquis avant projetCARRE.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/Croquis avant projetCARRE.webp",
+    "width": 2480,
+    "height": 2475
+  },
+  "projects/eclore/04 Vue détail.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/04 Vue détail.webp 240w",
+      "/assets/images/resized/480/projects/eclore/04 Vue détail.webp 480w",
+      "/assets/images/resized/600/projects/eclore/04 Vue détail.webp 600w",
+      "/assets/images/resized/800/projects/eclore/04 Vue détail.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/04 Vue détail.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/04 Vue détail.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "projects/eclore/03 Vue douche.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/03 Vue douche.webp 240w",
+      "/assets/images/resized/480/projects/eclore/03 Vue douche.webp 480w",
+      "/assets/images/resized/600/projects/eclore/03 Vue douche.webp 600w",
+      "/assets/images/resized/800/projects/eclore/03 Vue douche.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/03 Vue douche.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/03 Vue douche.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "projects/eclore/02 vue ensemble.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/02 vue ensemble.webp 240w",
+      "/assets/images/resized/480/projects/eclore/02 vue ensemble.webp 480w",
+      "/assets/images/resized/600/projects/eclore/02 vue ensemble.webp 600w",
+      "/assets/images/resized/800/projects/eclore/02 vue ensemble.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/02 vue ensemble.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/02 vue ensemble.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "projects/eclore/01 Entree salle de douche.png": {
+    "srcset": [
+      "/assets/images/resized/240/projects/eclore/01 Entree salle de douche.webp 240w",
+      "/assets/images/resized/480/projects/eclore/01 Entree salle de douche.webp 480w",
+      "/assets/images/resized/600/projects/eclore/01 Entree salle de douche.webp 600w",
+      "/assets/images/resized/800/projects/eclore/01 Entree salle de douche.webp 800w",
+      "/assets/images/resized/1200/projects/eclore/01 Entree salle de douche.webp 1200w"
+    ],
+    "src": "/assets/images/resized/800/projects/eclore/01 Entree salle de douche.webp",
+    "width": 1086,
+    "height": 1448
+  },
   "projects/articuler/2_PLAN_EXTENSION_SUR_EXISTANT_06-copie.jpg": {
     "srcset": [
       "/assets/images/resized/240/projects/articuler/2_PLAN_EXTENSION_SUR_EXISTANT_06-copie.webp 240w",

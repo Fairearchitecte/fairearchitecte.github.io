@@ -1,0 +1,257 @@
+---
+layout: post
+title:  "Eclore"
+slug: "eclore"
+seo_title: "Eclore – Rénovation salle de bains | FAIRE Architecte Grand Est"
+description: "Rénovation salle de bains de 12 m² conçue en mission complète par FAIRE Architecte. Architecture intérieure, décoration et aménagement Budget : 30 000 € HT."
+categories:
+- Rénovations
+breadcrumbs:
+  - name: "Eclore"
+    url: "/"
+  - name: "Portfolio"
+    url: "/portfolio/"
+  - name: "Rénovations"
+    url: "/portfolio/renovations/"
+date:   2026-06-01 12:19:21 +0100
+thumbnailback: "/assets/images/projects/eclore/TERRAZZO.png"
+thumbnailback-alt: "Voir le projet Eclore – Rénovation salle de bains à Chalons en Champagne, FAIRE Architecte"
+thumbnailfront: "/assets/images/projects/eclore/Croquis avant projetCARRE.jpg"
+thumbnailfront-alt: "Voir le projet Ancrer – Rénovation salle de bains à Chalons en Champagne, FAIRE Architecte"
+detail1a: "Maître d’ouvrage"
+detail1b: "Privé"
+detail2a: "Mission"
+detail2b: "Conception et chantier"
+detail3a: "Superficie"
+detail3b: "12 m2"
+detail4a: "Montant des travaux"
+detail4b: "< 30 000 € HT"
+detail5a: ""
+detail5b: ""
+detail6a: "" 
+detail6b: "" 
+description1: "Une salle de bain figée dans les années 80. Du lambris sombre partout, un carrelage brun, une baignoire beige. Fonctionnel, certes, mais sans vie, sans lumière, sans surprise. L'envie : tout changer.<br><br><strong>Une métamorphose par la matière</strong><br><br>Le terrazzo s'est imposé dès le début. Pas comme un choix raisonnable, mais comme une évidence. Déployé du sol jusqu'au mur, il envahit l'espace de ses éclats colorés, ocre, bleu, terracotta, et le transforme en quelque chose qu'on n'attendait pas dans une maison de campagne. C'est lui qui donne le tempo. Tout le reste suit."
+description2: "<strong>Une palette assumée</strong><br><br>Le plafond terracotta, c'est le coup d'audace. Celui qui fait hésiter, puis convaincre, puis ne plus imaginer autre chose une fois réalisé. Il prolonge les tons chauds du terrazzo vers le haut et enveloppe l'espace d'une chaleur presque enveloppante. La robinetterie dorée, le meuble bois foncé. Rien de superflu. Juste ce qu'il faut pour que ça tienne.<br><br><strong>Un espace qui s'affirme</strong><br><br>Le grand miroir multiplie la lumière. La pièce respire. On est loin du point de départ, très loin, et c'est exactement ça l'objectif. Pas de compromis, pas de demi-mesure. Juste une salle de bain qui a enfin décidé d'éclore."
+
+img1: "/assets/images/projects/eclore/IMAGE AVANT 01 .JPG"
+altimg1: "Photo avant du projet Eclore – rénovation salle de bain, FAIRE Architecte"
+captionimg1: "PHOTO AVANT DU PROJET _ Une salle de bain dans son jus"
+
+img2: "/assets/images/projects/eclore/01 Entree salle de douche.png"
+altimg2: "Photo projet terminé – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg2: "Un espace chaleureux en terrazzo et noyer"
+
+img3: "/assets/images/projects/eclore/IMAGE AVANT 02.JPG"
+altimg3: "Photo avant du projet Eclore – rénovation salle de bain, FAIRE Architecte"
+captionimg3: "PHOTO AVANT DU PROJET _ Une salle de bain dans son jus"
+
+img4: "/assets/images/projects/eclore/02 vue ensemble.png"
+altimg4: "Photo projet terminé – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg4: "La couleur comme fil conducteur du projet"
+
+img5: "/assets/images/projects/eclore/03 Vue douche.png"
+altimg5: "Photo projet terminé – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg5: "Le laiton apporte une seconde touche de chaleur"
+
+img6: "/assets/images/projects/eclore/04 Vue détail.png"
+altimg6: "Photo projet terminé – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg6: "Un plan sur mesure qui reprend le terrazzo pour une unicité"
+
+img7: "/assets/images/projects/eclore/PLAN.png"
+altimg7: "Plan avant/après – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg7: "Redéfinition de l'espace pour une meilleure ergonomie"
+
+img8: "/assets/images/projects/eclore/ELEVATIONS.png"
+altimg8: "Elevation détails carrelage – projet Eclore, rénovation salle de bains 12 m², FAIRE Architecte"
+captionimg8: "Travail de calepinage du carrelage"
+---
+<div id="main-page-content">   
+    <!-- Row -->
+    <div class="content-row small row_padding_top padding-lat-20" data-bgcolor="#0c0c0c">
+        <h2>Description</h2>
+        <div class="secondary-font project-desc">
+            <div class="project-desc-col"><p><span>{{ page.description1 }}</span></p></div>
+            <div class="project-desc-col"><p><span>{{ page.description2 }}</span></p></div>
+            <hr><hr>
+        </div>
+    </div> 
+    <!--/Row -->
+    <!-- Row -->
+    <div class="content-row row_padding_top light-section" data-bgcolor="#ffffff">                                
+        <div class="one_half">
+        {% if page.img1 and page.img1 != "" and page.img1 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img1 }}" class="image-link">
+                    {% assign img1 = page.img1 %}
+                    {% assign img1alt = page.altimg1 %}
+                    {% include img.html
+                        path=img1
+                        alt=img1alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg1 }}</figcaption>
+            </figure>
+        {% endif %}
+        </div>   
+        <div class="one_half last">
+        {% if page.img2 and page.img2 != "" and page.img2 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img2 }}" class="image-link">
+                    {% assign img2 = page.img2 %}
+                    {% assign img2alt = page.altimg2 %}
+                    {% include img.html
+                        path=img2
+                        alt=img2alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg2 }}</figcaption>
+            </figure>
+        {% endif %}
+        </div>                   
+    </div> 
+    <!--/Row -->         
+    <!-- Row -->
+    <div class="content-row row_padding_top light-section" data-bgcolor="#ffffff">                                
+        <div class="one_half">
+            {% if page.img3 and page.img3 != "" and page.img3 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img3 }}" class="image-link">
+                    {% assign img3 = page.img3 %}
+                    {% assign img3alt = page.altimg3 %}
+                    {% include img.html
+                        path=img3
+                        alt=img3alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg3 }}</figcaption>
+            </figure>
+            {% endif %}
+        </div>   
+        <div class="one_half last">
+            {% if page.img4 and page.img4 != "" and page.img4 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img4 }}" class="image-link">
+                    {% assign img4 = page.img4 %}
+                    {% assign img4alt = page.altimg4 %}
+                    {% include img.html
+                        path=img4
+                        alt=img4alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg4 }}</figcaption>
+            </figure>
+            {% endif %}
+        </div>
+    </div>
+    <!--/Row -->
+    <!-- Row -->
+    <div class="content-row row_padding_top light-section" data-bgcolor="#ffffff">    
+        <div class="one_half">
+            {% if page.img5 and page.img5 != "" and page.img5 != nil %}                                              
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img5 }}" class="image-link">
+                    {% assign img5 = page.img5 %}
+                    {% assign img5alt = page.altimg5 %}
+                    {% include img.html
+                        path=img5
+                        alt=img5alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg5 }}</figcaption>
+            </figure>
+            {% endif %}
+        </div>   
+        <div class="one_half last">
+            {% if page.img6 and page.img6 != "" and page.img6 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img6 }}" class="image-link">
+                    {% assign img6 = page.img6 %}
+                    {% assign img6alt = page.altimg6 %}
+                    {% include img.html
+                        path=img6
+                        alt=img6alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg6 }}</figcaption>
+            </figure>
+            {% endif %}                                           
+        </div>                               
+    </div> 
+    <!--/Row -->
+    <!-- Row -->
+    <div class="content-row row_padding_top light-section" data-bgcolor="#ffffff">                                
+        <div class="one_half">
+            {% if page.img7 and page.img7 != "" and page.img7 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img7 }}" class="image-link">
+                    {% assign img7 = page.img7 %}
+                    {% assign img7alt = page.altimg7 %}
+                    {% include img.html
+                        path=img7
+                        alt=img7alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg7 }}</figcaption>
+            </figure>
+            {% endif %}
+        </div>   
+        <div class="one_half last">
+            {% if page.img8 and page.img8 != "" and page.img8 != nil %}
+            <figure class="has-animation" data-delay="200">
+                <a href="{{ page.img8 }}" class="image-link">
+                    {% assign img8 = page.img8 %}
+                    {% assign img8alt = page.altimg8 %}
+                    {% include img.html
+                        path=img8
+                        alt=img8alt
+                        class=""
+                        style=""
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        loading="lazy" %}
+                </a>
+                <figcaption>{{ page.captionimg8 }}</figcaption>
+            </figure>
+            {% endif %}
+        </div>   
+    </div> 
+    <!--/Row -->
+    <!-- Row -->
+    <!--<div class="content-row small row_padding_bottom light-section text-align-center" data-bgcolor="#ffffff">
+        <hr>
+        <hr class="destroy">
+        <div class="button-box has-animation" data-delay="100">             
+            <div class="clapat-button-wrap parallax-wrap hide-ball">
+                <div class="clapat-button parallax-element">
+                    <div class="button-border rounded parallax-element-second">
+                        <a target="_self" href="/contact">
+                            <span data-hover="Je me lance !">Me contacter</span>
+                        </a>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>-->
+    <!--/Row -->   
+</div>
+<!--/Main Page Content --> 
