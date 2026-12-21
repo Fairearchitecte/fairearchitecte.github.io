@@ -52,6 +52,11 @@ Construit avec [Jekyll](https://jekyllrb.com/) et un thème Minima personnalisé
    npm install
    ```
 
+   Si `npm run build:images` affiche ensuite *Could not load the "sharp" module using the win32-x64 runtime*, c'est que la version Windows de `sharp` n'a pas été installée (cas d'un `node_modules` créé sur un autre système). La réinstaller avec :
+   ```powershell
+   npm install --include=optional
+   ```
+
 > **WSL (Windows Subsystem for Linux) :** si vous utilisez un terminal WSL, les `node_modules` installés sous Windows natif ne sont pas accessibles. Relancez `npm install` depuis votre terminal WSL avant d'exécuter les scripts.
 
 ---
@@ -104,11 +109,27 @@ Construit avec [Jekyll](https://jekyllrb.com/) et un thème Minima personnalisé
 
 ## Générer les vignettes responsive
 
-Le script redimensionne toutes les images de `assets/images/` en trois largeurs (480, 800, 1200 px) au format WebP et écrit les chemins dans `_data/responsive_images.json`.
+Le script redimensionne toutes les images de `assets/images/` en cinq largeurs (240, 480, 600, 800, 1200 px) au format WebP et écrit les chemins dans `_data/responsive_images.json`.
+
+Deux réglages selon le nom du fichier :
+
+| Nom du fichier | Exemples | Compression | Largeurs |
+|---|---|---|---|
+| contient `PLAN` ou `SANSPERTE` (majuscules ou minuscules) | `02_PLAN_RDC.jpg`, `ELEVATIONS_SANSPERTE.png` | WebP quasi sans perte | 240 → 1200, plus 1800 et 2400 si l'original est assez grand |
+| tout le reste (photos, croquis, maquettes…) | `01_SALON_APRES.jpg` | WebP qualité 75 | 240 → 1200 |
+
+La compression standard rend flous les traits fins des dessins techniques. **Tout plan, coupe, élévation ou façade doit donc avoir `PLAN` ou `SANSPERTE` dans son nom de fichier.** Exemples : `PLAN_COUPE.jpg`, `FACADE_SUD_SANSPERTE.png`. Attention, le mot est cherché n'importe où dans le nom : un fichier `PLANCHER.jpg` serait lui aussi traité comme un plan.
 
 ```bash
 npm run build:images
 ```
+
+Bon à savoir :
+
+- **Le script recrée tout le dossier `resized/`** à chaque lancement. Seules les images réellement modifiées apparaissent comme changées dans Git, et le JSON est trié de la même façon sur Windows, macOS et Linux.
+- **Noms de fichiers avec espaces, accents ou extension en majuscules** (`02 vue ensemble.png`, `04 Vue détail.png`, `IMAGE AVANT 01 .JPG`) : ils fonctionnent, car le script encode les adresses et reconnaît `.JPG` comme `.jpg`. Pour les nouveaux projets, préférer malgré tout des noms sans espaces ni accents.
+- **Visionneuse :** au clic sur une image d'un projet, la visionneuse affiche la plus grande version WebP générée (1200 px pour les photos, jusqu'à 2400 px pour les plans), pas le fichier d'origine.
+- **Arrêter `jekyll serve` avant de lancer le script**, puis le relancer ensuite. Sinon Jekyll peut reconstruire le site pendant que le script tourne et afficher d'anciennes données jusqu'au prochain redémarrage.
 
 ---
 
@@ -134,7 +155,7 @@ Créer un sous-dossier dans `assets/images/projects/` portant le **slug** du pro
 assets/images/projects/nom-du-projet/
 ```
 
-Y déposer toutes les images du projet en `.jpg` ou `.png`. Nommer les fichiers de façon claire (ex. `01_FACADE_AVANT.jpg`, `02_PLAN_RDC.jpg`…).
+Y déposer toutes les images du projet en `.jpg` ou `.png`. Nommer les fichiers de façon claire, de préférence sans espaces ni accents (ex. `01_FACADE_AVANT.jpg`, `02_PLAN_RDC.jpg`…). Les dessins techniques (plans, coupes, élévations, façades dessinées) doivent contenir `PLAN` ou `SANSPERTE` dans leur nom, pour ne pas être rendus flous (voir « Générer les vignettes responsive »).
 
 Pour les deux images de vignette (thumbnail), prévoir une version carrée suffixée `Vcarre` — ex. `01_FACADE_AVANTVcarre.jpg` — utilisée comme thumbnail de face sur la page portfolio.
 
@@ -273,6 +294,8 @@ bundle exec jekyll serve
 ```
 
 Le site est alors accessible sur `http://localhost:4000`.
+
+La première construction prend plusieurs minutes (environ 3 minutes, à cause de la minification). Le site est reconstruit automatiquement à chaque fichier modifié, ce qui prend aussi quelques minutes. Pour arrêter le serveur : `Ctrl + C` dans le terminal.
 
 ---
 

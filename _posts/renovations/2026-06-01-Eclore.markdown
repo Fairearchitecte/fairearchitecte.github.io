@@ -61,7 +61,7 @@ img7: "/assets/images/projects/eclore/PLAN.png"
 altimg7: "Nouvelle organisation de la salle de bains de 12 m² avec espace douche"
 captionimg7: "Redéfinition de l'espace pour une meilleure ergonomie"
 
-img8: "/assets/images/projects/eclore/ELEVATIONS.png"
+img8: "/assets/images/projects/eclore/ELEVATIONS_SANSPERTE.png"
 altimg8: "Détail du calepinage et des raccords du carrelage en terrazzo"
 captionimg8: "Travail de calepinage du carrelage"
 ---

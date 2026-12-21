@@ -81,7 +81,7 @@ captionimg6: "MAQUETTE DE CONCEPTION _ Montrer les espaces à l’échelle et le
                         alt=img1alt
                         class=""
                         style=""
-                        sizes="(max-width: 767px) 100vw, 50vw"
+                        sizes="100vw"
                         loading="lazy" %}
                 </a>
                 <figcaption>{{ page.captionimg1 }}</figcaption>
@@ -98,7 +98,7 @@ captionimg6: "MAQUETTE DE CONCEPTION _ Montrer les espaces à l’échelle et le
                         alt=img2alt
                         class=""
                         style=""
-                        sizes="(max-width: 767px) 100vw, 50vw"
+                        sizes="100vw"
                         loading="lazy" %}
                 </a>
                 <figcaption>{{ page.captionimg2 }}</figcaption>
